@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment variables (JANGAN pernah di-commit!)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Next.js build output
+next/.next/
+next/out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# PM2
+.pm2/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Upload files (payment proofs)
+backend/public/uploads/
+
+# IDE
+.vscode/
+.idea/
+
+# TypeScript build info
+*.tsbuildinfo
